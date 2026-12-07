@@ -1,0 +1,4 @@
+# The site lives in tacontigo-web/. This tells Netlify to build from there;
+# the build command, headers and redirects are in tacontigo-web/netlify.toml.
+[build]
+  base = "tacontigo-web"
