@@ -214,8 +214,7 @@ const HeroSection = () => {
         </div>
 
         <div className="hero-meta">
-          <span><b>Tue–Sat</b> 11:30–8:30</span>
-          <span><b>Sun</b> 12–8</span>
+          <span><b>Tue–Sun</b> 11:30–8:30</span>
           <span><b>13900 US-1</b>, Chester</span>
         </div>
         <div className="hero-hint" ref={hintRef} aria-hidden="true">Scroll ↓</div>

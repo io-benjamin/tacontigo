@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Route, Routes, Link } from "react-router-dom";
 import HomePage from "./HomePage";
 import Catering from "./Catering";
 import About from "./About";
+import RouteMeta from "./RouteMeta";
 import menuImage from './assets/Menu/TacontigoMenu.JPG';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faInstagram, faFacebook } from "@fortawesome/free-brands-svg-icons";
@@ -11,6 +12,7 @@ import "./App.css";
 function App() {
   return (
     <Router>
+      <RouteMeta />
       <div className="app-root">
         <header className="site-header">
           <div className="site-header-inner">
@@ -29,11 +31,11 @@ function App() {
 
             {/* Center: Brand */}
             <div className="nav-center">
-              <h1 className="banner">
+              <div className="banner">
                 <Link to="/" className="banner-link">
                   TACONTIGO
                 </Link>
-              </h1>
+              </div>
             </div>
 
             {/* Right: CTA Button + Socials */}
@@ -72,6 +74,17 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/About" element={<About />} />
             <Route path="/Catering" element={<Catering />} />
+            <Route
+              path="*"
+              element={
+                <div style={{ textAlign: "center", padding: "20vh 1.5rem" }}>
+                  <h1>Page not found</h1>
+                  <p>
+                    That page doesn't exist. <Link to="/">Head back to the menu</Link>.
+                  </p>
+                </div>
+              }
+            />
           </Routes>
         </main>
       </div>

@@ -16,8 +16,7 @@ const Footer = () => (
     <div className="section">
       <h2>Hours</h2>
       <p>Monday: Closed</p>
-      <p>Tuesday - Saturday: 11:30 AM - 8:30 PM</p>
-      <p>Sunday: 12:00 PM - 8:00 PM</p>
+      <p>Tuesday - Sunday: 11:30 AM - 8:30 PM</p>
     </div>
 
     <div className="divider"></div>
@@ -25,12 +24,12 @@ const Footer = () => (
     <div className="section">
       <h2>Contact</h2>
       <p><a href="mailto:tacontigofamilia@gmail.com">tacontigofamilia@gmail.com</a></p>
-      <p><a href="tel:8042921401">804-292-1401</a></p>
+      <p><a href="tel:+18046837487">(804) 683-7487</a></p>
     </div>
   </div>
     <div className="footer-note-container">
     <h3 className="footer-note">
-        © 2024 All Rights Reserved | Managed by <a href="https://tryvera.dev" target="_blank" rel="noopener noreferrer">Benjamin Estrada</a>
+        © {new Date().getFullYear()} All Rights Reserved | Managed by <a href="https://tryvera.dev" target="_blank" rel="noopener noreferrer">Benjamin Estrada</a>
       </h3>
     </div>
   </>

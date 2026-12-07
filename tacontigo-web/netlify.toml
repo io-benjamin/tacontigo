@@ -19,7 +19,8 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Unknown URLs get the 404 page with a real 404 status (see public/_redirects).
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404

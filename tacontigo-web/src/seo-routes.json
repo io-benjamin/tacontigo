@@ -1,0 +1,22 @@
+{
+  "/": {
+    "title": "Tacontigo | Birria & Street Taco Food Truck in Chester, VA",
+    "description": "Family recipes from Guadalajara: birria tacos, tortas, burritos and more from our food truck on Route 1 in Chester, VA. Order ahead or book taco catering.",
+    "heading": "Tacontigo: birria and street tacos in Chester, VA"
+  },
+  "/About": {
+    "title": "About Tacontigo | Family Taco Truck in Chester, VA",
+    "description": "Meet the family behind Tacontigo, a taco food truck in Chester, VA serving Guadalajara recipes. Hours, location, FAQs and photos from our events.",
+    "heading": "About Tacontigo, a family taco truck in Chester, VA"
+  },
+  "/Catering": {
+    "title": "Taco Catering in Chester, VA | Tacontigo",
+    "description": "Book Tacontigo taco catering for office parties, birthdays, weddings and special occasions in Chester, VA and nearby. Build your order online.",
+    "heading": "Taco catering in Chester, VA"
+  },
+  "404": {
+    "title": "Page not found | Tacontigo",
+    "description": "This page doesn't exist. Visit Tacontigo, a taco food truck at 13900 US-1 in Chester, VA.",
+    "heading": "Page not found"
+  }
+}
