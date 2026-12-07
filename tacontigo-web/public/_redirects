@@ -1,1 +1,6 @@
-/*    /index.html   200
+# Real pages (/, /About, /Catering) are served from their own HTML files.
+# Lowercase versions show the same page (its canonical tag points to the capitalized URL).
+/about       /About.html      200
+/catering    /Catering.html   200
+# Anything else gets the 404 page with a real 404 status, so Google doesn't index made-up URLs.
+/*           /404.html        404

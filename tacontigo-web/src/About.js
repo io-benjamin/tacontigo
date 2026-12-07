@@ -66,11 +66,11 @@ function About() {
         </div>
       </div>
     <div className='image-container'>
-          <img src={event1} alt='event 1' onClick={() => openModal(event1)} style={{cursor: 'pointer'}}/>
-          <img src={event2} alt='event 2' onClick={() => openModal(event2)} style={{cursor: 'pointer'}}/>
-          <img src={event3} alt='event 3' onClick={() => openModal(event3)} style={{cursor: 'pointer'}}/>
-          <img src={event4} alt='event 4' onClick={() => openModal(event4)} style={{cursor: 'pointer'}}/>
-          <img src={event5} alt='event 5' onClick={() => openModal(event5)} style={{cursor: 'pointer'}}/>
+          <img src={event1} alt='Tacontigo catering setup at a customer event, number 1' loading="lazy" onClick={() => openModal(event1)} style={{cursor: 'pointer'}}/>
+          <img src={event2} alt='Tacontigo catering setup at a customer event, number 2' loading="lazy" onClick={() => openModal(event2)} style={{cursor: 'pointer'}}/>
+          <img src={event3} alt='Tacontigo catering setup at a customer event, number 3' loading="lazy" onClick={() => openModal(event3)} style={{cursor: 'pointer'}}/>
+          <img src={event4} alt='Tacontigo catering setup at a customer event, number 4' loading="lazy" onClick={() => openModal(event4)} style={{cursor: 'pointer'}}/>
+          <img src={event5} alt='Tacontigo catering setup at a customer event, number 5' loading="lazy" onClick={() => openModal(event5)} style={{cursor: 'pointer'}}/>
     </div>
     <div className="About-inquiry">
           <h2>Want our food trucks at your event?</h2>
@@ -86,7 +86,7 @@ function About() {
       <div className="faq-container">
         <div className="faq-item">
           <h3>What are your hours of operation?</h3>
-          <p>We're open Tuesday through Saturday from 11:30 AM to 8 PM, and Sunday from 12 PM to 8 PM.</p>
+          <p>We're open Tuesday through Sunday from 11:30 AM to 8:30 PM. We're closed on Mondays.</p>
         </div>
         <div className="faq-item">
           <h3>Do you offer delivery?</h3>

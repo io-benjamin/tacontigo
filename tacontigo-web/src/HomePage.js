@@ -13,12 +13,12 @@ import image6 from './assets/food-images/6.jpg';
 import image14 from './assets/food-images/14.jpg';
 import image8 from './assets/food-images/8.jpg';
 import image15 from './assets/food-images/15.jpg';
-import image2 from './assets/food-images/2.png';
-import image3 from './assets/food-images/3.png';
-import image5 from './assets/food-images/5.png';
-import image7 from './assets/food-images/7.png';
-import image1 from './assets/food-images/1.png';
-import image9 from './assets/food-images/9.png';
+import image2 from './assets/food-images/2.jpg';
+import image3 from './assets/food-images/3.jpg';
+import image5 from './assets/food-images/5.jpg';
+import image7 from './assets/food-images/7.jpg';
+import image1 from './assets/food-images/1.jpg';
+import image9 from './assets/food-images/9.jpg';
 
 // Food data configuration
 const FOOD_DATA = [
@@ -64,7 +64,7 @@ function HomePage() {
           <div className="carousel-track">
             {duplicatedFoodData.map((item, index) => (
               <div key={index} className="carousel-card">
-                <img src={item.image} alt={item.name} className="carousel-image" />
+                <img src={item.image} alt={item.name} className="carousel-image" loading="lazy" />
                 <div className="carousel-label">
                   <span>{item.name}</span>
                 </div>
